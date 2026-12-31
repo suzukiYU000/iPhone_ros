@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>ja</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.2</string>
+	<key>CFBundleVersion</key>
+	<string>4</string>
+	<key>NSCameraUsageDescription</key>
+	<string>カメラ画像・深度・姿勢を端末で表示し、ROS接続時に送信します。</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>実験用PCと通信します。</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>現在地と方位を端末で表示し、ROS接続時に送信します。</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>マイクの音声波形を端末で表示し、ROS接続時に音声を送信します。</string>
+	<key>NSMotionUsageDescription</key>
+	<string>実験用に運動・気圧・歩数を計測します。</string>
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<false/>
+	</dict>
+	<key>UILaunchScreen</key>
+	<dict/>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+</dict>
+</plist>
