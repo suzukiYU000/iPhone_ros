@@ -2,11 +2,11 @@
 
 iPhone の背面 LiDAR で測った距離とカメラの色を組み合わせ、Ubuntu で立体的に表示します。マウスで視点を変え、気になる瞬間をカラー点群（PLY）として保存できます。**3D 表示だけなら ROS のインストールは不要です。**
 
-[導入ガイド](docs/SETUP.md) · [解説動画をダウンロード（MP4・1分21秒）](../../releases/download/v1.2.0/PhoneROS-Quickstart.mp4) · [AI に渡すプロンプト](AGENT_PROMPT.md) · [ROS 1 の使い方](docs/ROS1.md)
+[導入ガイド](docs/SETUP.md) · [GitHub で動画を見る（1分21秒）](../../releases/tag/v1.2.0) · [AI に渡すプロンプト](AGENT_PROMPT.md) · [ROS 1 の使い方](docs/ROS1.md)
 
-[![Ubuntu のビューアで合成データの部屋を回転する様子。机の上に球と箱がある](docs/media/demo.gif)](../../releases/download/v1.2.0/PhoneROS-Quickstart.mp4)
+[![Ubuntu のビューアで合成データの部屋を回転する様子。机の上に球と箱がある](docs/media/demo.gif)](../../releases/tag/v1.2.0)
 
-*デモの部屋は合成データです。解説動画は英語ナレーション・日本語字幕付き。キー入力と保存は日英の画面案内で説明します。 [字幕ファイル](docs/media/PhoneROS.ja.srt) · [動画の目次](docs/VIDEO.md)*
+*デモの部屋は合成データです。解説動画は英語ナレーション・日本語字幕付き。キー入力と保存は日英の画面案内で説明します。 [MP4 を保存](../../releases/download/v1.2.0/PhoneROS-Quickstart.mp4) · [字幕ファイル](docs/media/PhoneROS.ja.srt) · [動画の目次](docs/VIDEO.md)*
 
 ## まず Ubuntu で試す
 

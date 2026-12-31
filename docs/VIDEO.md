@@ -1,8 +1,10 @@
 # 1分21秒で見る PhoneROS
 
-[解説動画をダウンロードする（MP4）](../../../releases/download/v1.2.0/PhoneROS-Quickstart.mp4) · [日本語字幕（SRT）](media/PhoneROS.ja.srt) · [コマンドをコピーする](SETUP.md)
+[GitHub 上で再生する](../../../releases/tag/v1.2.0) · [MP4 を保存する](../../../releases/download/v1.2.0/PhoneROS-Quickstart.mp4) · [日本語字幕（SRT）](media/PhoneROS.ja.srt) · [コマンドをコピーする](SETUP.md)
 
 英語の合成ナレーションと日本語の焼き込み字幕で進みます。キー入力と PLY 保存は、音声を止めて日英の画面案内を表示します。画面は iPhone シミュレータ、Ubuntu の実際のビューア、模擬接続による例です。
+
+https://github.com/user-attachments/assets/e5ad0e63-c444-44bc-8dad-5c2b1385046f
 
 | 時間 | 内容 | 操作 |
 | --- | --- | --- |

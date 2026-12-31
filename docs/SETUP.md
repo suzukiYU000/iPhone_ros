@@ -8,7 +8,7 @@ Ubuntu でデモだけ試す場合は手順 1 まで。iPhone に PhoneROS 1.2 �
 
 確認環境は Ubuntu 24.04 デスクトップ、システムの Python 3 です。3D 表示には NumPy、Pillow、Tk が必要です。画面のない SSH セッションではウィンドウを開けません。
 
-1. GitHub のこのリポジトリで「Releases」→「v1.2.0」→「Assets」を開き、`PhoneROS-3D.zip` と `SHA256SUMS` を同じフォルダーに保存します。「Source code (zip)」は開発用です。
+1. GitHub の[リリース v1.2.0](../../../releases/tag/v1.2.0) で「Assets」を開き、`PhoneROS-3D.zip` と `SHA256SUMS` を同じフォルダーに保存します。「Source code (zip)」は開発用です。
 2. 保存先で右クリックして「端末で開く」を選びます。次の照合で `PhoneROS-3D.zip: OK` または「完了」が表示されることを確認します。不一致の場合は起動せず、同じリリースから取得し直してください。
 
 ```bash
